@@ -4,6 +4,10 @@
 
 Address: Manžan 2C, 6000 Koper, Slovenia. Phone +386 41 380 921. Email vsenin@gmail.com. VAT SI88608646.
 
+## Summary
+
+K.V.S. d.o.o., based in Koper, Slovenia, supplies industrial, construction and port cranes, wire rope and chain hoists, and spare parts for every make except truck-mounted cranes. You send the nameplate data; we find an original, equivalent or refurbished part and send an offer with price, delivery time and documents.
+
 ## Pages
 - [Slovenščina](https://neocuttech-ao.github.io/kvs-crane-landing/sl/): Mostni, portalni, konzolni in stolpni žerjavi, vrvna in verižna dvigala ter rezervni deli za vse znamke. Pošljite podatke s tipske tablice in prejmite ponudbo.
 - [Hrvatski](https://neocuttech-ao.github.io/kvs-crane-landing/hr/): Mosne, portalne, konzolne i toranjske dizalice, užetna i lančana vitla te rezervni dijelovi za sve marke. Pošaljite podatke s natpisne pločice i dobijte ponudu.
