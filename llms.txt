@@ -1,0 +1,15 @@
+# K.V.S., proizvodnja, storitve, trgovina, d.o.o.
+
+> From Koper, Slovenia, we supply overhead, gantry, jib and tower cranes, wire rope and chain hoists, and the spare parts that keep them running, to customers across the EU. Send us the nameplate data and we will find the right part.
+
+Address: Manžan 2C, 6000 Koper, Slovenia. Phone +386 41 380 921. Email vsenin@gmail.com. VAT SI88608646.
+
+## Pages
+- [Slovenščina](https://neocuttech-ao.github.io/kvs-crane-landing/sl/): Mostni, portalni, konzolni in stolpni žerjavi, vrvna in verižna dvigala ter rezervni deli za vse znamke. Pošljite podatke s tipske tablice in prejmite ponudbo.
+- [Hrvatski](https://neocuttech-ao.github.io/kvs-crane-landing/hr/): Mosne, portalne, konzolne i toranjske dizalice, užetna i lančana vitla te rezervni dijelovi za sve marke. Pošaljite podatke s natpisne pločice i dobijte ponudu.
+- [English](https://neocuttech-ao.github.io/kvs-crane-landing/en/): Overhead, gantry, jib and tower cranes, wire rope and chain hoists, and spare parts for every make. Send the nameplate data and get an offer.
+- [Deutsch](https://neocuttech-ao.github.io/kvs-crane-landing/de/): Brücken-, Portal-, Schwenk- und Turmdrehkrane, Seil- und Kettenzüge sowie Ersatzteile aller Hersteller. Typenschilddaten senden und Angebot erhalten.
+
+## Legal
+- [Legal notice](https://neocuttech-ao.github.io/kvs-crane-landing/en/legal-notice/)
+- [Privacy policy](https://neocuttech-ao.github.io/kvs-crane-landing/en/privacy/)

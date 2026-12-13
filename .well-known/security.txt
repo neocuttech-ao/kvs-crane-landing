@@ -1,0 +1,4 @@
+Contact: mailto:vsenin@gmail.com
+Expires: 2027-12-31T23:00:00.000Z
+Preferred-Languages: sl, hr, en, de
+Canonical: https://neocuttech-ao.github.io/kvs-crane-landing/.well-known/security.txt
